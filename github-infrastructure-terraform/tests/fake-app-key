@@ -1,0 +1,2 @@
+Placeholder read by file(var.github_app.pem_path) during `terraform test`.
+The GitHub provider is mocked, so this content is never used to sign anything.
